@@ -9,6 +9,9 @@
   UDP idle-timeout overflow, connection addresses kept after half close,
   server stability when a client resets first, TIME_WAIT shortened to 5s,
   DERP-map null tolerance, and netcheck socket cleanup.
+* Prebuilt libraries for all 11 release targets are published as
+  `native-7dda98775372-1`; the build hook downloads and verifies them by
+  default.
 * No API changes.
 
 ## 1.0.1
