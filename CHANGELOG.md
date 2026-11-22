@@ -1,3 +1,16 @@
+## 1.1.0
+
+* Update the pinned Tailcat to upstream commit `7dda98775372` (Go 1.27.4,
+  C ABI version 1). The C header change is documentation only: a
+  zero-capacity UDP read now consumes one datagram.
+* The build now takes upstream's current feature tags, which enables
+  `useproxy` (needed for sandboxed and proxied environments).
+* Upstream fixes included in this pin: zero-capacity UDP reads,
+  UDP idle-timeout overflow, connection addresses kept after half close,
+  server stability when a client resets first, TIME_WAIT shortened to 5s,
+  DERP-map null tolerance, and netcheck socket cleanup.
+* No API changes.
+
 ## 1.0.1
 
 * Windows: a listener waiting a second or more for a connection, or a socket
