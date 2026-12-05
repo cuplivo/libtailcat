@@ -1,3 +1,20 @@
+## 0.8.0
+
+* The native library is built from [Tailcat v0.8.0](https://github.com/tailscale/tailcat/releases/tag/v0.8.0)
+  (upstream commit `b9491c13c639`) with Go 1.27.4. The C ABI is unchanged.
+* The package version now tracks the pinned Tailcat release: `libtailcat 0.8.0`
+  wraps `tailcat 0.8.0`. The previous `1.1.0` was a fork pin that tracked
+  Tailcat `main`; the Dart API is unchanged, so this is a numbering change,
+  not an API change.
+* The native libraries are built from this pin by the fork's CI and published
+  as `native-b9491c13c639-1`; the build hook downloads and verifies them by
+  default.
+* Includes the fixes from the 1.1.0 pin (zero-capacity UDP reads, UDP
+  idle-timeout overflow, connection addresses kept after half close, server
+  stability when a client resets first, TIME_WAIT shortened to 5s, DERP-map
+  null tolerance, and netcheck socket cleanup) and upstream libtailcat
+  1.0.2's packaging and binding-documentation updates.
+
 ## 1.1.0
 
 * Update the pinned Tailcat to upstream commit `7dda98775372` (Go 1.27.4,
@@ -12,6 +29,19 @@
 * Prebuilt libraries for all 11 release targets are published as
   `native-7dda98775372-1`; the build hook downloads and verifies them by
   default.
+
+## 1.0.2
+
+* The native library is built from [Tailcat v0.8.0](https://github.com/tailscale/tailcat/releases/tag/v0.8.0)
+  (upstream commit `b9491c13c639`) with Go 1.27.4. The C ABI is unchanged.
+* `TailcatServer.close` and `TailcatClient.close` could hang after a few
+  hundred recent short connections. Closed TCP connections now linger for
+  5 seconds instead of 60, so new connections that reuse a recent port also
+  stall far less often.
+* A DERP map from `derpMapUrl` with a `null` region or node crashed the
+  library; such entries are now ignored.
+* A server's address could carry fewer than two relays, or none, when a
+  region's node list started with STUN-only nodes.
 * No API changes.
 
 ## 1.0.1
