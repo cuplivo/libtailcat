@@ -5,7 +5,7 @@
 library;
 
 /// `native-<commit>-<n>`; empty until a native release is pinned.
-const nativeReleaseTag = 'native-7dda98775372-1';
+const nativeReleaseTag = 'native-b9491c13c639-1';
 
 /// Base URL of GitHub release downloads.
 const nativeReleaseBaseUrl =
@@ -14,27 +14,27 @@ const nativeReleaseBaseUrl =
 /// SHA-256 (hex) by `NativeTarget.artifactFileName`. Generated; don't edit.
 const nativeArtifacts = <String, String>{
   'libtailcat-macos-arm64.dylib':
-      'fdb39bc0307a8f27a3e5d07735a8b4f5a92783c7e8c1e9532458bedf98095de7',
+      '20e56de26086b381b8a37eabcd4e582013c10fdec75c408fab880be7e32a9b48',
   'libtailcat-macos-x64.dylib':
-      '6b66ac53c36742d1f1ee58ac896f296a4a8045901cc33fabeff51c608dd5e87c',
+      '21b4910fcde247191eaa024b3f6d9d4e2d671dc9fea919f3cab14e8a150a7a7b',
   'libtailcat-ios-arm64-iphoneos.dylib':
-      '0b821c7de639c73daaacd679e69f457ae524f4a6732efb34308bb24723c44924',
+      'a11b0d6ff5c2e0c31728cc7429e3729c7dd5acf4610cd25f9d4879b3592f6495',
   'libtailcat-ios-arm64-iphonesimulator.dylib':
-      'ae62ad47aa28bb2669a5fa485a40a39d91c54a2420a8124b3944fd2e6ef68f76',
+      '661d93a3c04093a62d5b50341774f90e828722b0a0d123d5a5610f4979666eeb',
   'libtailcat-ios-x64-iphonesimulator.dylib':
-      'a60c7e22627c44a988c91e878e3efbd1b1a7f78aa791a05cfc49ae140d02396b',
+      '1673d447a652e2f3c393db243105753c88fb5e15a54616f8b57ae797b7370279',
   'libtailcat-linux-x64.so':
-      '24c21c90d6ab539d2876954dfd2f7202baed562ea44da16ce26a3f23071f7b9f',
+      'cb246c11f2de63326024faa380cc28a0ba2beb96feb53b5e10788bf82d248806',
   'libtailcat-linux-arm64.so':
-      'eef3070f44dd86d8852c9a08f30f70b7d1c3a30bd364313e4cce2f5d1dac093a',
+      '6d4f3c56eff80c0255eb1dd1fdd5364899d5b441ea071afbdda78c696d2807c4',
   'libtailcat-windows-x64.dll':
-      '52b48947ecbb57a557affeaeb2a7c84db5a7f2242550691514cb93cd22956fda',
+      '121339cc5702403fb17d58bd6e613511a64ea94bc16543d342e6fe273d946d41',
   'libtailcat-android-arm64.so':
-      'cb38c5471270b4bd946b0b632ea5a58b70443ab381b46dbb118846344a87e5fc',
+      'ee93dd5c2f0c011fb55eab819deb8ce81c0be9e0b762307393e9ecf48bba74ec',
   'libtailcat-android-x64.so':
-      'bfc30fa09d060868688a078e832515ee99c9a17736d61dc76407e8d280640c3b',
+      '6517193426e98e78b5d0f976ade9d321e37b0aacda744113ceedcf4d5d1131fb',
   'libtailcat-android-arm.so':
-      'd28be522b553f7c421e28c314bb688ef7474e306790f38c881206d51fa3aa71a',
+      'd65c01b09ef2a675d48f0ce036812816c5e44c5c3e23fbc6671585d7db6709fe',
 };
 
 /// The prebuilt artifacts of one native release.
